@@ -102,6 +102,9 @@ The best open-source CAD software for self-hosting, customization, and data owne
 - **[SolveSpace](https://github.com/solvespace/solvespace)** 🔗  
   Lightweight, constraint-based parametric 2D/3D CAD modeler with a unique workflow.
 
+- **[TrueDraft CAD](https://github.com/truedraftcad/truedraft-cad)** 🏠  
+  Open-source (GNU AGPL-3.0) browser-based 2D/3D architectural floor plan CAD studio with sketch/PDF-to-CAD tracing, live 3D cutaway & material takeoffs, AutoCAD R12 DXF import/export, scaled Blueprint PDFs, and watertight 3D-printable STL export. Live web studio at [truedraftcad.com](https://www.truedraftcad.com).
+
 - **[CadQuery](https://github.com/CadQuery/cadquery)** 🐍  
   Python library for building parametric 3D models. Think "OpenSCAD but with Python power."
 
