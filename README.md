@@ -84,6 +84,9 @@ The best open-source CAD software for self-hosting, customization, and data owne
 
 ### 🌟 Dedicated Open-Source CAD Software
 
+- **[CADground](https://github.com/flatlogic/cadground)**  
+  Local 3D scan editor and agent harness for measurements and editable CAD reconstruction, with STEP, STL and GLB export.
+
 - **[FreeCAD](https://github.com/FreeCAD/FreeCAD)** 🐧  
   The most powerful open-source parametric 3D CAD modeler. Supports complex assemblies, BIM, FEM analysis, and Python scripting.
 
